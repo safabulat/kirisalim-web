@@ -42,8 +42,8 @@ _flutter.buildConfig = {"engineRevision":"af7e796e161ae0bb1ff0758c71a7105418bd9d
 
 
 // Ağır dosyalar (main.dart.js, varlıklar) GitHub Pages'ten değil jsDelivr'den: Türkiye'den Pages ~20 KB/s.
-// tools/publish-web.sh "https://cdn.jsdelivr.net/gh/safabulat/kirisalim-web@0da3fcde5a68951eb9aaaa1be6481c12661534e2/" yerine commit'e sabitli adresi yazar; yerelde boş kalır → aynı klasör.
-const cdn = 'https://cdn.jsdelivr.net/gh/safabulat/kirisalim-web@0da3fcde5a68951eb9aaaa1be6481c12661534e2/'.startsWith('https://') ? 'https://cdn.jsdelivr.net/gh/safabulat/kirisalim-web@0da3fcde5a68951eb9aaaa1be6481c12661534e2/' : '';
+// tools/publish-web.sh "__KIRISALIM_CDN__" yerine commit'e sabitli adresi yazar; yerelde boş kalır → aynı klasör.
+const cdn = '__KIRISALIM_CDN__'.startsWith('https://') ? '__KIRISALIM_CDN__' : '';
 _flutter.loader.load({
   config: cdn ? { entrypointBaseUrl: cdn, assetBase: cdn } : {},
 });
